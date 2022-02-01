@@ -17,5 +17,5 @@ HPARAMS_REGISTRY["prior_1b_lyrics_finetune_roma_alignedlyrics"] = prior_1b_lyric
 
 - サンプリング用スクリプトを実行
 ```bash
-./run_scripts/run_train_prior_1b_lyrics_finetune_roma_alignedLyrics.sh
+run_sample_prior_1b_lyrics_finetune_roma_11708_alignedLyrics.sh
 ```
