@@ -11,6 +11,7 @@ dataset
         │       └──music2.json
         ├── sampling_list
         │       └──sampling_list.csv
+        ├── title_genre_list.csv
         └── wav_data
                 ├──music1.wav
                 └──music2.wav
