@@ -1,1 +1,1 @@
-## [Wikiホームに戻る](https://github.com/kuboko-jp/jukebox-jp/wiki)
+## [WikiのHomeに戻る](https://github.com/kuboko-jp/jukebox-jp/wiki)
