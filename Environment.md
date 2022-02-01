@@ -11,12 +11,6 @@ docker build -t jukebox:latest ./environment
 ```bash
 docker run -it --name jukebox --gpus all -v $(pwd):/workspace jukebox:latest /bin/bash
 ```
-```bash
-docker start jukebox
-```
-```bash
-docker attach jukebox
-```
 - Jukeboxパッケージをコンテナにインストール
 ```bash
 pip install -e .
