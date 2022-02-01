@@ -8,3 +8,12 @@ git clone https://github.com/kuboko-jp/jukebox-jp.git
 ```bash
 docker build -t jukebox:latest ./environment
 ```
+```bash
+docker run -it --name jukebox --gpus all -v $(pwd):/workspace jukebox:latest /bin/bash
+```
+```bash
+docker start jukebox
+```
+```bash
+docker attach jukebox
+```
